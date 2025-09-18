@@ -1,0 +1,39 @@
+{
+    "amount": {
+        "type": "numeric",
+        "min": 0,
+        "max": 100000
+    },
+    "reporting date": {
+        "type": "datetime",
+        "min": "2024-01-01",
+        "max": "2024-12-31"
+    },
+    "category": {
+        "type": "category",
+        "allowed": ["A", "B", "C", "D"]
+    },
+    "score": {
+        "type": "numeric",
+        "min": 0,
+        "max": 10
+    },
+    "created_at": {
+        "type": "datetime",
+        "min": "2023-01-01",
+        "max": "2025-01-01"
+    },
+    "status": {
+        "type": "category",
+        "allowed": ["active", "inactive", "pending", "archived"]
+    },
+    "description": {
+        "type": "string",
+        "max_length": 255
+    },
+    "user_id": {
+        "type": "numeric",
+        "min": 1,
+        "max": 999999
+    }
+}
